@@ -1,13 +1,3 @@
-/* =========================================================
-   TEMA FIM DE ANO — Alecrim Platters
-   Verde pinheiro + dourado. Tudo escopado em body.festive,
-   então para encerrar a campanha basta tirar a classe do <body>
-   (ou remover o <link> deste arquivo).
-
-   Carregue DEPOIS do style.css:
-   <link rel="stylesheet" href="style.css" />
-   <link rel="stylesheet" href="festive.css" />
-   ========================================================= */
 
 body.festive {
   --f-pine: #0f3b2e;
@@ -98,7 +88,12 @@ body.festive .btn-outline:hover {
 body.festive #sobre {
   background: var(--f-ivory);
 }
-body.festive .sobre-title em,
+body.festive .sobre-title {
+  color: var(--f-pine);
+}
+body.festive .sobre-desc {
+  color: #3d4a43;
+}
 body.festive .sobre-tag {
   color: var(--f-gold-deep);
 }
